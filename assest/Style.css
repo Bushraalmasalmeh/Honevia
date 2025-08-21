@@ -1,0 +1,300 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Great+Vibes&family=Lato:wght@400;700&display=swap');
+
+
+:root {
+  --color-primary: #c5997d;   /* Gold Beige */
+  --color-secondary: #3f2716; /* Dark Brown */
+  --color-accent: #eee3d6;    /* Light Beige */
+  --color-hover: #a99078;     /* Soft Hover */
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-accent);
+  font-family: 'Lato';
+  line-height: 1.6;
+  color: var(--color-secondary);
+
+  h1,h2,h3 {
+    font-family:"Playfair Display", serif;
+  }
+}
+
+/* -- Header-- */
+header.header {
+  background-color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  height:50px;
+}
+
+header.header img {
+  width: 180px;
+  margin-left: -30px;
+}
+
+header.header ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header.header li a {
+  text-decoration: none;
+  color: var(--color-secondary);
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 20px;
+  /* transition: background 0.3s; */
+}
+
+header.header li a:hover {
+  background: var(--color-hover);
+  color: white;
+}
+
+/* --Hero-- */
+.hero {
+  background-image: url('images/Beach_BG3.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--color-secondary);
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-family: 'Playfair Display', serif;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: -10px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+/* -----Sections(cards, grids, etc.)--- */
+section {
+  padding: 50px 20px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--color-primary);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-content {
+  padding: 15px;
+}
+/* Intro Section */
+.intro {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.intro-item i {
+  font-size: 2rem;
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}
+
+.intro-item h3 {
+  margin-bottom: 10px;
+  color: var(--color-secondary);
+}
+
+/* Featured Destinations */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.295);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.featured-destinations h2,h3,p{
+  /* padding: 10px 20px; */
+  text-align: center;
+  margin: 10px 0;
+ 
+}
+
+/* Testimonials */
+.testimonials {
+  background: var(--color-accent);
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 20px;
+  margin: 40px 0;
+}
+
+.testimonials-grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.testimonial {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  font-style: italic;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* ------Forms------*/
+form {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+form input, 
+form select, 
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+form button {
+  background: var(--color-primary);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover {
+  background: var(--color-hover);
+}
+
+/* ---Footer--- */
+footer {
+  background-color: var(--color-hover);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+footer .social {
+  margin-top: 10px;
+}
+
+footer .social a {
+  color: var(--color-accent);          
+  font-size: 24px; /*icon size*/
+  margin: 0 10px;     
+  transition: color 0.3s;
+}
+
+footer .social a:hover {
+  color: var(--color-secondary);       
+}
+
+/* ----Responsive Design--- */
+@media (max-width: 1024px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  header.header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header.header ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
