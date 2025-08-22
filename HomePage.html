@@ -6,6 +6,7 @@
   <title>Honevia - Home</title>
   <link rel="icon" type="image/x-icon" href="assest/images/icon.ico">
   <link rel="stylesheet" href="assest/Style.css">
+  <!-- import for icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
@@ -13,9 +14,11 @@
   <!-- Header -->
   <header class="header">
     <img src="assest/images/Honevia_logo.svg" alt="Honevia Logo" class="logo">
+
+    
     <nav>
       <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#" class="active">Home</a></li>
         <li><a href="destinations.html">Destinations</a></li>
         <li><a href="packages.html">Packages</a></li>
         <li><a href="booking.html">Booking</a></li>
@@ -30,11 +33,18 @@
   <section class="hero">
     <div class="hero-text">
      <h1>Welcome to <span style="font-family:great vibes;">H</span>onevia</h1> 
-      <p>Where Every Trip Becomes a Love Story.</p>
+      <p >Where Every Trip Becomes a Love Story.</p>
     </div>
   </section>
-
-  <!-- Intro Section -->
+  <!-- Company Intro -->
+<section class="company-intro container" style="text-align:center; padding: 60px 20px;">
+  <h2>About <span style="font-family:great vibes;">H</span>onevia</h2>
+  <p style="max-width:700px; margin: 20px auto; font-size: 18px; line-height: 1.6;">
+    Honevia is your trusted honeymoon travel agency, dedicated to crafting romantic journeys filled with elegance, intimacy, and unforgettable moments. From planning the perfect itinerary to ensuring every detail is flawless, we make your dream honeymoon a reality.
+  </p>
+  
+</section>
+  <!-- Why honevia Section -->
   <section class="intro container">
     <h2>Why<span style="font-family:great vibes;">H</span>onevia?</h2>
     <div class="intro-grid">
@@ -58,27 +68,43 @@
 <hr style="border-style:dashed;border-width: 1px; border-color:#c5997d ; ">
 
   <!-- Featured Destinations -->
-  <section class="featured-destinations">
+  <section class="featured-destinations" style="text-align: center;">
     <h2 style="text-align: center;">Featured Destinations</h2>
     <div class="cards">
       <div class="card">
+        <a href="destinations.html">
         <img src="assest/images/maldive.jpeg" alt="Maldives">
+        </a>
         <h3>Maldives</h3>
         <p>Crystal clear waters and dreamy sunsets.</p>
+        <button type="button"  style="margin-top: 20px; margin-bottom: 10px;width: 100px;">
+      <a href="destinations.html" style="text-decoration: none; color: #eee3d6;"> Book Now </a>
+      </button>
       </div>
       <div class="card">
+        <a href="destinations.html">
         <img src="assest/images/paris.jpeg" alt="Paris">
+        </a>
         <h3>Paris</h3>
         <p>The city of love and timeless romance.</p>
+        <button type="button"  style="margin-top: 20px; margin-bottom: 10px;width: 100px;">
+      <a href="booking.html" style="text-decoration: none; color: #eee3d6;"> Book Now</a>
+      </button>
       </div>
       <div class="card">
+        <a href="destinations.html">
         <img src="assest/images/bali.jpeg" alt="Bali">
+        </a>
         <h3>Bali</h3>
         <p>Tropical beauty with a touch of adventure.</p>
+        <button type="button"  style="margin-top: 20px; margin-bottom: 10px;width: 100px;">
+      <a href="booking.html" style="text-decoration: none; color: #eee3d6;"> Book Now</a>
+      </button>
       </div>
     </div>
   </section>
 <hr style="border-style:dashed;border-width: 1px; border-color:#c5997d ; ">
+
     <!-- Testimonials -->
   <section class="testimonials container">
     <h2>Loved by Our Clients</h2>
@@ -101,7 +127,9 @@
 
   <!-- Footer -->
   <footer>
+
     <p>&copy; 2025 Honevia. All rights reserved.</p>
+
     <div class="social">
       <a href="#"><i class="fa fa-facebook"></i></a>
       <a href="#"><i class="fa fa-instagram"></i></a>
